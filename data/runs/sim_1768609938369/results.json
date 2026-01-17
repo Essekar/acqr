@@ -1,0 +1,174 @@
+{
+  "run_id": "sim_1768609938369",
+  "timestamp": "2026-01-17T00:32:18.370Z",
+  "duplicates": [
+    {
+      "id": "1840281f-deb9-47af-b5c3-79a5fee11386",
+      "pair_id": "001xx0000001AAA_001yy0000001BBB",
+      "accountA_id": "001xx0000001AAA",
+      "accountB_id": "001yy0000001BBB",
+      "winner_id": "001yy0000001BBB",
+      "loser_id": "001xx0000001AAA",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: acme.com",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "005xx0000001AAA",
+          "loser_value": "005yy0000001BBB"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "001yy0000001BBB",
+      "winner_explanation": "More recent activity",
+      "winner_data": {
+        "id": "001yy0000001BBB",
+        "name": "Acme Corp",
+        "website": "https://www.acme.com",
+        "industry": "Technology",
+        "type": "Customer",
+        "billing_city": "San Francisco",
+        "billing_state": "CA",
+        "billing_country": "United States",
+        "annual_revenue": 520000000,
+        "employees": 2600,
+        "owner_id": "005yy0000001BBB",
+        "created_date": "2023-03-10T11:00:00Z",
+        "source_company": "CompanyB"
+      },
+      "loser_data": {
+        "id": "001xx0000001AAA",
+        "name": "Acme Corporation",
+        "website": "https://www.acme.com",
+        "industry": "Technology",
+        "type": "Customer",
+        "billing_city": "San Francisco",
+        "billing_state": "CA",
+        "billing_country": "United States",
+        "annual_revenue": 500000000,
+        "employees": 2500,
+        "owner_id": "005xx0000001AAA",
+        "created_date": "2023-01-15T10:30:00Z",
+        "source_company": "CompanyA"
+      }
+    },
+    {
+      "id": "5e0e1926-d29b-45ef-852b-31103c725ae4",
+      "pair_id": "001xx0000001AAB_001yy0000001BBC",
+      "accountA_id": "001xx0000001AAB",
+      "accountB_id": "001yy0000001BBC",
+      "winner_id": "001xx0000001AAB",
+      "loser_id": "001yy0000001BBC",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: globaltech.com",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "005xx0000001AAB",
+          "loser_value": "005yy0000001BBC"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "001xx0000001AAB",
+      "winner_explanation": "More recent activity",
+      "winner_data": {
+        "id": "001xx0000001AAB",
+        "name": "GlobalTech Industries",
+        "website": "https://www.globaltech.com",
+        "industry": "Manufacturing",
+        "type": "Customer",
+        "billing_city": "Chicago",
+        "billing_state": "IL",
+        "billing_country": "United States",
+        "annual_revenue": 1200000000,
+        "employees": 5000,
+        "owner_id": "005xx0000001AAB",
+        "created_date": "2023-02-20T14:15:00Z",
+        "source_company": "CompanyA"
+      },
+      "loser_data": {
+        "id": "001yy0000001BBC",
+        "name": "Global Tech Solutions",
+        "website": "https://www.globaltech.com",
+        "industry": "Manufacturing",
+        "type": "Customer",
+        "billing_city": "Detroit",
+        "billing_state": "MI",
+        "billing_country": "United States",
+        "annual_revenue": 1150000000,
+        "employees": 4800,
+        "owner_id": "005yy0000001BBC",
+        "created_date": "2023-01-25T16:30:00Z",
+        "source_company": "CompanyB"
+      }
+    },
+    {
+      "id": "b12691c4-8ff7-48aa-882d-86041fc1b516",
+      "pair_id": "001xx0000001AAC_001yy0000001BBD",
+      "accountA_id": "001xx0000001AAC",
+      "accountB_id": "001yy0000001BBD",
+      "winner_id": "001yy0000001BBD",
+      "loser_id": "001xx0000001AAC",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: techstart.io",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "005xx0000001AAC",
+          "loser_value": "005yy0000001BBD"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "001yy0000001BBD",
+      "winner_explanation": "Higher ARR ($85,000,000 vs $75,000,000)",
+      "winner_data": {
+        "id": "001yy0000001BBD",
+        "name": "TechStart Inc",
+        "website": "https://www.techstart.io",
+        "industry": "Software",
+        "type": "Prospect",
+        "billing_city": "Seattle",
+        "billing_state": "WA",
+        "billing_country": "United States",
+        "annual_revenue": 85000000,
+        "employees": 400,
+        "owner_id": "005yy0000001BBD",
+        "created_date": "2023-08-15T12:45:00Z",
+        "source_company": "CompanyB"
+      },
+      "loser_data": {
+        "id": "001xx0000001AAC",
+        "name": "TechStart Solutions",
+        "website": "https://www.techstart.io",
+        "industry": "Software",
+        "type": "Prospect",
+        "billing_city": "Austin",
+        "billing_state": "TX",
+        "billing_country": "United States",
+        "annual_revenue": 75000000,
+        "employees": 350,
+        "owner_id": "005xx0000001AAC",
+        "created_date": "2023-06-10T09:00:00Z",
+        "source_company": "CompanyA"
+      }
+    }
+  ],
+  "summary": {
+    "total_pairs": 3,
+    "auto_merge": 0,
+    "needs_human": 3,
+    "reject": 0
+  }
+}

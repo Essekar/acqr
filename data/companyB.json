@@ -1,0 +1,221 @@
+[
+  {
+    "json": {
+      "company": "Splunk Inc",
+      "users": [
+        {
+          "id": "005yy0000001BBB",
+          "name": "Amanda Thompson",
+          "email": "amanda.thompson@splunk.com",
+          "title": "Enterprise Account Executive",
+          "territory": "Financial Services",
+          "quota": 3000000
+        },
+        {
+          "id": "005yy0000001BBC",
+          "name": "Carlos Garcia",
+          "email": "carlos.garcia@splunk.com",
+          "title": "Strategic Account Manager",
+          "territory": "Fortune 500",
+          "quota": 4000000
+        },
+        {
+          "id": "005yy0000001BBD",
+          "name": "Rachel Kim",
+          "email": "rachel.kim@splunk.com",
+          "title": "Account Executive",
+          "territory": "Government & Public Sector",
+          "quota": 2200000
+        }
+      ],
+      "accounts": [
+        {
+          "id": "001yy0000001BBB",
+          "name": "Acme Corp",
+          "website": "https://www.acme.com",
+          "industry": "Technology",
+          "type": "Customer",
+          "billing_city": "San Francisco",
+          "billing_state": "CA",
+          "billing_country": "United States",
+          "annual_revenue": 520000000,
+          "employees": 2600,
+          "owner_id": "005yy0000001BBB",
+          "created_date": "2023-03-10T11:00:00Z"
+        },
+        {
+          "id": "001yy0000001BBC",
+          "name": "Global Tech Solutions",
+          "website": "https://www.globaltech.com",
+          "industry": "Manufacturing",
+          "type": "Customer",
+          "billing_city": "Detroit",
+          "billing_state": "MI",
+          "billing_country": "United States",
+          "annual_revenue": 1150000000,
+          "employees": 4800,
+          "owner_id": "005yy0000001BBC",
+          "created_date": "2023-01-25T16:30:00Z"
+        },
+        {
+          "id": "001yy0000001BBD",
+          "name": "TechStart Inc",
+          "website": "https://www.techstart.io",
+          "industry": "Software",
+          "type": "Prospect",
+          "billing_city": "Seattle",
+          "billing_state": "WA",
+          "billing_country": "United States",
+          "annual_revenue": 85000000,
+          "employees": 400,
+          "owner_id": "005yy0000001BBD",
+          "created_date": "2023-08-15T12:45:00Z"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "003yy0000001BBB",
+          "account_id": "001yy0000001BBB",
+          "first_name": "Jennifer",
+          "last_name": "Martinez",
+          "email": "jennifer.martinez@acme.com",
+          "title": "CISO",
+          "phone": "+1-415-555-0150",
+          "department": "Security",
+          "owner_id": "005yy0000001BBB"
+        },
+        {
+          "id": "003yy0000001BBC",
+          "account_id": "001yy0000001BBB",
+          "first_name": "Michael",
+          "last_name": "Davis",
+          "email": "michael.davis@acme.com",
+          "title": "Director of Analytics",
+          "phone": "+1-415-555-0151",
+          "department": "Data & Analytics",
+          "owner_id": "005yy0000001BBB"
+        },
+        {
+          "id": "003yy0000001BBD",
+          "account_id": "001yy0000001BBC",
+          "first_name": "Susan",
+          "last_name": "Brown",
+          "email": "susan.brown@globaltech.com",
+          "title": "VP of Security Operations",
+          "phone": "+1-313-555-0250",
+          "department": "Security",
+          "owner_id": "005yy0000001BBC"
+        },
+        {
+          "id": "003yy0000001BBE",
+          "account_id": "001yy0000001BBD",
+          "first_name": "Kevin",
+          "last_name": "Lee",
+          "email": "kevin.lee@techstart.io",
+          "title": "Head of Engineering",
+          "phone": "+1-206-555-0350",
+          "department": "Engineering",
+          "owner_id": "005yy0000001BBD"
+        }
+      ],
+      "opportunities": [
+        {
+          "id": "006yy0000001BBB",
+          "account_id": "001yy0000001BBB",
+          "name": "Acme - Security Analytics Platform",
+          "stage": "Proposal/Price Quote",
+          "amount": 920000,
+          "probability": 80,
+          "close_date": "2024-03-20",
+          "type": "New Business",
+          "lead_source": "Inbound Lead",
+          "description": "Splunk Enterprise Security deployment for SOC modernization and threat detection",
+          "owner_id": "005yy0000001BBB",
+          "created_date": "2023-11-15T10:30:00Z",
+          "next_step": "Security architecture review",
+          "forecast_category": "Commit"
+        },
+        {
+          "id": "006yy0000001BBC",
+          "account_id": "001yy0000001BBB",
+          "name": "Acme - Observability Suite Renewal",
+          "stage": "Negotiation/Review",
+          "amount": 450000,
+          "probability": 95,
+          "close_date": "2024-02-25",
+          "type": "Renewal",
+          "lead_source": "Existing Customer",
+          "description": "Annual renewal of Splunk Cloud and Observability suite for application monitoring",
+          "owner_id": "005yy0000001BBB",
+          "created_date": "2023-12-05T14:00:00Z",
+          "next_step": "Contract signature",
+          "forecast_category": "Commit"
+        },
+        {
+          "id": "006yy0000001BBD",
+          "account_id": "001yy0000001BBB",
+          "name": "Acme - Data Analytics Expansion",
+          "stage": "Qualification",
+          "amount": 650000,
+          "probability": 50,
+          "close_date": "2024-05-15",
+          "type": "Expansion",
+          "lead_source": "Existing Customer",
+          "description": "Expansion of Splunk platform for business analytics and machine learning use cases",
+          "owner_id": "005yy0000001BBB",
+          "created_date": "2024-01-08T09:15:00Z",
+          "next_step": "Business case development",
+          "forecast_category": "Pipeline"
+        },
+        {
+          "id": "006yy0000001BBE",
+          "account_id": "001yy0000001BBC",
+          "name": "GlobalTech - SIEM Migration",
+          "stage": "Proposal/Price Quote",
+          "amount": 1100000,
+          "probability": 65,
+          "close_date": "2024-04-30",
+          "type": "New Business",
+          "lead_source": "Partner Referral",
+          "description": "Migration from legacy SIEM to Splunk Enterprise Security with professional services",
+          "owner_id": "005yy0000001BBC",
+          "created_date": "2023-10-20T11:45:00Z",
+          "next_step": "Technical proof of concept",
+          "forecast_category": "Commit"
+        },
+        {
+          "id": "006yy0000001BBF",
+          "account_id": "001yy0000001BBC",
+          "name": "GlobalTech - Cloud Migration Analytics",
+          "stage": "Closed Won",
+          "amount": 750000,
+          "probability": 100,
+          "close_date": "2024-01-15",
+          "type": "New Business",
+          "lead_source": "Webinar",
+          "description": "Splunk Cloud deployment for cloud migration monitoring and optimization",
+          "owner_id": "005yy0000001BBC",
+          "created_date": "2023-08-30T16:20:00Z",
+          "next_step": "Implementation planning",
+          "forecast_category": "Closed"
+        },
+        {
+          "id": "006yy0000001BBG",
+          "account_id": "001yy0000001BBD",
+          "name": "TechStart - DevOps Observability",
+          "stage": "Prospecting",
+          "amount": 220000,
+          "probability": 25,
+          "close_date": "2024-06-15",
+          "type": "New Business",
+          "lead_source": "Cold Call",
+          "description": "Splunk Observability Cloud for application performance monitoring and DevOps insights",
+          "owner_id": "005yy0000001BBD",
+          "created_date": "2024-01-12T13:30:00Z",
+          "next_step": "Product demonstration",
+          "forecast_category": "Pipeline"
+        }
+      ]
+    }
+  }
+]

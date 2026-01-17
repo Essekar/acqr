@@ -1,0 +1,217 @@
+{
+  "organization": "Cisco Systems",
+  "salesReps": [
+    {
+      "id": "005xx0000001AAA",
+      "name": "Michael Chen",
+      "email": "michael.chen@cisco.com",
+      "title": "Senior Account Executive",
+      "territory": "West Coast Enterprise",
+      "quota": 2500000
+    },
+    {
+      "id": "005xx0000001AAB",
+      "name": "Sarah Williams",
+      "email": "sarah.williams@cisco.com",
+      "title": "Account Executive",
+      "territory": "East Coast Enterprise",
+      "quota": 2000000
+    },
+    {
+      "id": "005xx0000001AAC",
+      "name": "David Rodriguez",
+      "email": "david.rodriguez@cisco.com",
+      "title": "Strategic Account Manager",
+      "territory": "Global Accounts",
+      "quota": 3500000
+    }
+  ],
+  "accounts": [
+    {
+      "id": "001xx0000001AAA",
+      "name": "Acme Corporation",
+      "website": "https://www.acme.com",
+      "industry": "Technology",
+      "type": "Customer",
+      "billing_city": "San Francisco",
+      "billing_state": "CA",
+      "billing_country": "United States",
+      "annual_revenue": 500000000,
+      "employees": 2500,
+      "owner_id": "005xx0000001AAA",
+      "created_date": "2023-01-15T10:30:00Z"
+    },
+    {
+      "id": "001xx0000001AAB",
+      "name": "GlobalTech Industries",
+      "website": "https://www.globaltech.com",
+      "industry": "Manufacturing",
+      "type": "Customer",
+      "billing_city": "Chicago",
+      "billing_state": "IL",
+      "billing_country": "United States",
+      "annual_revenue": 1200000000,
+      "employees": 5000,
+      "owner_id": "005xx0000001AAB",
+      "created_date": "2023-02-20T14:15:00Z"
+    },
+    {
+      "id": "001xx0000001AAC",
+      "name": "TechStart Solutions",
+      "website": "https://www.techstart.io",
+      "industry": "Software",
+      "type": "Prospect",
+      "billing_city": "Austin",
+      "billing_state": "TX",
+      "billing_country": "United States",
+      "annual_revenue": 75000000,
+      "employees": 350,
+      "owner_id": "005xx0000001AAC",
+      "created_date": "2023-06-10T09:00:00Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "003xx0000001AAA",
+      "account_id": "001xx0000001AAA",
+      "first_name": "Jennifer",
+      "last_name": "Martinez",
+      "email": "jennifer.martinez@acme.com",
+      "title": "CTO",
+      "phone": "+1-415-555-0100",
+      "department": "Technology",
+      "owner_id": "005xx0000001AAA"
+    },
+    {
+      "id": "003xx0000001AAB",
+      "account_id": "001xx0000001AAA",
+      "first_name": "Robert",
+      "last_name": "Johnson",
+      "email": "robert.johnson@acme.com",
+      "title": "VP of Infrastructure",
+      "phone": "+1-415-555-0101",
+      "department": "IT Operations",
+      "owner_id": "005xx0000001AAA"
+    },
+    {
+      "id": "003xx0000001AAC",
+      "account_id": "001xx0000001AAB",
+      "first_name": "Lisa",
+      "last_name": "Anderson",
+      "email": "lisa.anderson@globaltech.com",
+      "title": "Director of IT",
+      "phone": "+1-312-555-0200",
+      "department": "Information Technology",
+      "owner_id": "005xx0000001AAB"
+    },
+    {
+      "id": "003xx0000001AAD",
+      "account_id": "001xx0000001AAC",
+      "first_name": "James",
+      "last_name": "Wilson",
+      "email": "james.wilson@techstart.io",
+      "title": "CEO",
+      "phone": "+1-512-555-0300",
+      "department": "Executive",
+      "owner_id": "005xx0000001AAC"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "006xx0000001AAA",
+      "account_id": "001xx0000001AAA",
+      "name": "Acme - Network Infrastructure Upgrade",
+      "stage": "Proposal/Price Quote",
+      "amount": 850000,
+      "probability": 75,
+      "close_date": "2024-03-15",
+      "type": "New Business",
+      "lead_source": "Partner Referral",
+      "description": "Complete network infrastructure upgrade including Catalyst 9000 switches, ISR routers, and Firepower security appliances",
+      "owner_id": "005xx0000001AAA",
+      "created_date": "2023-11-01T14:20:00Z",
+      "next_step": "Technical review with customer IT team",
+      "forecast_category": "Commit"
+    },
+    {
+      "id": "006xx0000001AAB",
+      "account_id": "001xx0000001AAA",
+      "name": "Acme - Security Platform Renewal",
+      "stage": "Negotiation/Review",
+      "amount": 450000,
+      "probability": 90,
+      "close_date": "2024-02-28",
+      "type": "Renewal",
+      "lead_source": "Existing Customer",
+      "description": "Annual renewal of Cisco Secure suite including Umbrella, Duo, and Secure Endpoint",
+      "owner_id": "005xx0000001AAA",
+      "created_date": "2023-12-01T10:00:00Z",
+      "next_step": "Final pricing approval from CFO",
+      "forecast_category": "Commit"
+    },
+    {
+      "id": "006xx0000001AAC",
+      "account_id": "001xx0000001AAA",
+      "name": "Acme - Data Center Modernization",
+      "stage": "Qualification",
+      "amount": 1200000,
+      "probability": 40,
+      "close_date": "2024-06-30",
+      "type": "New Business",
+      "lead_source": "Webinar",
+      "description": "Data center refresh with UCS servers, Nexus switches, and HyperFlex hyperconverged infrastructure",
+      "owner_id": "005xx0000001AAA",
+      "created_date": "2024-01-05T11:30:00Z",
+      "next_step": "Schedule discovery workshop",
+      "forecast_category": "Pipeline"
+    },
+    {
+      "id": "006xx0000001AAD",
+      "account_id": "001xx0000001AAB",
+      "name": "GlobalTech - SD-WAN Deployment",
+      "stage": "Proposal/Price Quote",
+      "amount": 950000,
+      "probability": 70,
+      "close_date": "2024-04-15",
+      "type": "New Business",
+      "lead_source": "Cold Call",
+      "description": "Global SD-WAN deployment across 50 sites with Viptela technology",
+      "owner_id": "005xx0000001AAB",
+      "created_date": "2023-10-15T09:45:00Z",
+      "next_step": "Present ROI analysis to executive team",
+      "forecast_category": "Commit"
+    },
+    {
+      "id": "006xx0000001AAE",
+      "account_id": "001xx0000001AAB",
+      "name": "GlobalTech - Collaboration Suite",
+      "stage": "Closed Won",
+      "amount": 380000,
+      "probability": 100,
+      "close_date": "2024-01-10",
+      "type": "New Business",
+      "lead_source": "Partner Referral",
+      "description": "Webex suite deployment for 2000 users including meetings, calling, and devices",
+      "owner_id": "005xx0000001AAB",
+      "created_date": "2023-09-20T13:00:00Z",
+      "next_step": "Implementation kickoff",
+      "forecast_category": "Closed"
+    },
+    {
+      "id": "006xx0000001AAF",
+      "account_id": "001xx0000001AAC",
+      "name": "TechStart - Wireless Upgrade",
+      "stage": "Prospecting",
+      "amount": 180000,
+      "probability": 20,
+      "close_date": "2024-05-30",
+      "type": "New Business",
+      "lead_source": "Trade Show",
+      "description": "Campus wireless upgrade with Catalyst 9100 access points and DNA Center",
+      "owner_id": "005xx0000001AAC",
+      "created_date": "2024-01-10T15:20:00Z",
+      "next_step": "Initial discovery call",
+      "forecast_category": "Pipeline"
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "run_id": "sim_1768602802855",
+  "timestamp": "2026-01-16T22:33:22.855Z",
+  "duplicates": [
+    {
+      "id": "9afd851a-ee02-4bb4-aaa8-f2c87db9620a",
+      "pair_id": "4c0887cd-16e9-43b8-8eef-8f467dd81db0_b4b23aca-76ae-46c0-af27-fdd2ed9d982a",
+      "accountA_id": "4c0887cd-16e9-43b8-8eef-8f467dd81db0",
+      "accountB_id": "b4b23aca-76ae-46c0-af27-fdd2ed9d982a",
+      "winner_id": "4c0887cd-16e9-43b8-8eef-8f467dd81db0",
+      "loser_id": "b4b23aca-76ae-46c0-af27-fdd2ed9d982a",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.64,
+      "reasons": [
+        "Exact domain match: globalretail.com",
+        "Moderate name similarity: 72%",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "ffb67df4-4537-4d15-bea1-8ea66df4869d",
+          "loser_value": "7aa6fb53-8f10-4f0c-8a07-af2587e2bc68"
+        },
+        {
+          "field": "billing_country",
+          "winner_value": "United Kingdom",
+          "loser_value": "France"
+        },
+        {
+          "field": "industry",
+          "winner_value": "Finance",
+          "loser_value": "Technology"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "4c0887cd-16e9-43b8-8eef-8f467dd81db0",
+      "winner_explanation": "Higher ARR ($377,000,000 vs $175,000,000)",
+      "winner_data": {
+        "id": "4c0887cd-16e9-43b8-8eef-8f467dd81db0",
+        "name": "Global Retail Corp",
+        "domain": "globalretail.com",
+        "website": "https://www.globalretail.com",
+        "billing_country": "United Kingdom",
+        "industry": "Finance",
+        "annual_revenue": 377000000,
+        "segment": "MidMarket",
+        "owner_id": "ffb67df4-4537-4d15-bea1-8ea66df4869d",
+        "created_date": "2023-01-19",
+        "source_company": "CompanyA"
+      },
+      "loser_data": {
+        "id": "b4b23aca-76ae-46c0-af27-fdd2ed9d982a",
+        "name": "GlobalRetail LLC",
+        "domain": "globalretail.com",
+        "website": "https://www.globalretail.com",
+        "billing_country": "France",
+        "industry": "Technology",
+        "annual_revenue": 175000000,
+        "segment": "MidMarket",
+        "owner_id": "7aa6fb53-8f10-4f0c-8a07-af2587e2bc68",
+        "created_date": "2023-01-24",
+        "source_company": "CompanyB"
+      }
+    },
+    {
+      "id": "b6d68b82-77d4-43a1-8368-83ad93eadd3e",
+      "pair_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d_b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "accountA_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d",
+      "accountB_id": "b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "winner_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d",
+      "loser_id": "b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: acme.com",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "2d738198-6296-46a1-992f-be153bf30372",
+          "loser_value": "35fd2801-06a2-4871-b210-d1eaaaf85f03"
+        },
+        {
+          "field": "billing_country",
+          "winner_value": "United States",
+          "loser_value": "United Kingdom"
+        },
+        {
+          "field": "industry",
+          "winner_value": "Technology",
+          "loser_value": "Healthcare"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d",
+      "winner_explanation": "Higher ARR ($481,000,000 vs $382,000,000)",
+      "winner_data": {
+        "id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d",
+        "name": "Acme Inc",
+        "domain": "acme.com",
+        "website": "https://www.acme.com",
+        "billing_country": "United States",
+        "industry": "Technology",
+        "annual_revenue": 481000000,
+        "segment": "MidMarket",
+        "owner_id": "2d738198-6296-46a1-992f-be153bf30372",
+        "created_date": "2023-01-01",
+        "source_company": "CompanyA"
+      },
+      "loser_data": {
+        "id": "b6037639-efb2-4d4b-9c2c-ea48d011b255",
+        "name": "ACME Corporation",
+        "domain": "acme.com",
+        "website": "https://www.acme.com",
+        "billing_country": "United Kingdom",
+        "industry": "Healthcare",
+        "annual_revenue": 382000000,
+        "segment": "MidMarket",
+        "owner_id": "35fd2801-06a2-4871-b210-d1eaaaf85f03",
+        "created_date": "2023-01-01",
+        "source_company": "CompanyB"
+      }
+    },
+    {
+      "id": "2544090e-43d6-4960-8a81-bc9cd0eb17c3",
+      "pair_id": "27e12ea5-fee9-4b7a-b9d9-348e5183bab0_8f96dc45-bcf8-4c99-b392-b643f7b84334",
+      "accountA_id": "27e12ea5-fee9-4b7a-b9d9-348e5183bab0",
+      "accountB_id": "8f96dc45-bcf8-4c99-b392-b643f7b84334",
+      "winner_id": "8f96dc45-bcf8-4c99-b392-b643f7b84334",
+      "loser_id": "27e12ea5-fee9-4b7a-b9d9-348e5183bab0",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: techvision.io",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "08c4d139-e409-4659-9d39-335656b3808b",
+          "loser_value": "c7c7cd02-c1a3-4796-a52f-377a9be13b75"
+        },
+        {
+          "field": "billing_country",
+          "winner_value": "Germany",
+          "loser_value": "United States"
+        },
+        {
+          "field": "industry",
+          "winner_value": "Healthcare",
+          "loser_value": "Finance"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "8f96dc45-bcf8-4c99-b392-b643f7b84334",
+      "winner_explanation": "More recent activity",
+      "winner_data": {
+        "id": "8f96dc45-bcf8-4c99-b392-b643f7b84334",
+        "name": "Tech Vision Inc",
+        "domain": "techvision.io",
+        "website": "https://www.techvision.io",
+        "billing_country": "United States",
+        "industry": "Finance",
+        "annual_revenue": 324000000,
+        "segment": "MidMarket",
+        "owner_id": "c7c7cd02-c1a3-4796-a52f-377a9be13b75",
+        "created_date": "2023-01-15",
+        "source_company": "CompanyB"
+      },
+      "loser_data": {
+        "id": "27e12ea5-fee9-4b7a-b9d9-348e5183bab0",
+        "name": "TechVision Labs",
+        "domain": "techvision.io",
+        "website": "https://www.techvision.io",
+        "billing_country": "Germany",
+        "industry": "Healthcare",
+        "annual_revenue": 321000000,
+        "segment": "MidMarket",
+        "owner_id": "08c4d139-e409-4659-9d39-335656b3808b",
+        "created_date": "2023-01-13",
+        "source_company": "CompanyA"
+      }
+    },
+    {
+      "id": "36539854-5c7a-4df2-ab13-d4e5c5a5142a",
+      "pair_id": "949eab31-83e3-49ad-b40c-4cd08ecdde33_8e58bf21-1c0d-4cf7-b06a-3dc71ccde10c",
+      "accountA_id": "949eab31-83e3-49ad-b40c-4cd08ecdde33",
+      "accountB_id": "8e58bf21-1c0d-4cf7-b06a-3dc71ccde10c",
+      "winner_id": "8e58bf21-1c0d-4cf7-b06a-3dc71ccde10c",
+      "loser_id": "949eab31-83e3-49ad-b40c-4cd08ecdde33",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: innovatesys.com",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "7206fb93-cc97-4be9-90ed-7685c5ad5839",
+          "loser_value": "91a1effb-1b5c-4c6e-a179-aa8f7f4b4f63"
+        },
+        {
+          "field": "billing_country",
+          "winner_value": "Canada",
+          "loser_value": "Australia"
+        },
+        {
+          "field": "industry",
+          "winner_value": "Retail",
+          "loser_value": "Manufacturing"
+        },
+        {
+          "field": "segment",
+          "winner_value": "SMB",
+          "loser_value": "Enterprise"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "8e58bf21-1c0d-4cf7-b06a-3dc71ccde10c",
+      "winner_explanation": "Higher ARR ($453,000,000 vs $394,000,000)",
+      "winner_data": {
+        "id": "8e58bf21-1c0d-4cf7-b06a-3dc71ccde10c",
+        "name": "Innovate Systems Inc",
+        "domain": "innovatesys.com",
+        "website": "https://www.innovatesys.com",
+        "billing_country": "Australia",
+        "industry": "Manufacturing",
+        "annual_revenue": 453000000,
+        "segment": "Enterprise",
+        "owner_id": "91a1effb-1b5c-4c6e-a179-aa8f7f4b4f63",
+        "created_date": "2023-02-07",
+        "source_company": "CompanyB"
+      },
+      "loser_data": {
+        "id": "949eab31-83e3-49ad-b40c-4cd08ecdde33",
+        "name": "InnovateSys",
+        "domain": "innovatesys.com",
+        "website": "https://www.innovatesys.com",
+        "billing_country": "Canada",
+        "industry": "Retail",
+        "annual_revenue": 394000000,
+        "segment": "SMB",
+        "owner_id": "7206fb93-cc97-4be9-90ed-7685c5ad5839",
+        "created_date": "2023-01-28",
+        "source_company": "CompanyA"
+      }
+    },
+    {
+      "id": "8428383a-3911-4939-9375-64f736d5a271",
+      "pair_id": "85eb6dc3-437c-408d-a336-bb78ed902022_db7d51bc-a2a2-47ee-bdd1-2f7c6e99a155",
+      "accountA_id": "85eb6dc3-437c-408d-a336-bb78ed902022",
+      "accountB_id": "db7d51bc-a2a2-47ee-bdd1-2f7c6e99a155",
+      "winner_id": "85eb6dc3-437c-408d-a336-bb78ed902022",
+      "loser_id": "db7d51bc-a2a2-47ee-bdd1-2f7c6e99a155",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: skybridge.net",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "43597d5e-a36f-4dcb-b046-cd7c6f13f5c0",
+          "loser_value": "33f19c4f-ee9b-43c6-910f-191413178017"
+        },
+        {
+          "field": "billing_country",
+          "winner_value": "Australia",
+          "loser_value": "Germany"
+        },
+        {
+          "field": "industry",
+          "winner_value": "Manufacturing",
+          "loser_value": "Energy"
+        },
+        {
+          "field": "segment",
+          "winner_value": "Enterprise",
+          "loser_value": "SMB"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "85eb6dc3-437c-408d-a336-bb78ed902022",
+      "winner_explanation": "Higher ARR ($428,000,000 vs $364,000,000)",
+      "winner_data": {
+        "id": "85eb6dc3-437c-408d-a336-bb78ed902022",
+        "name": "SkyBridge Solutions",
+        "domain": "skybridge.net",
+        "website": "https://www.skybridge.net",
+        "billing_country": "Australia",
+        "industry": "Manufacturing",
+        "annual_revenue": 428000000,
+        "segment": "Enterprise",
+        "owner_id": "43597d5e-a36f-4dcb-b046-cd7c6f13f5c0",
+        "created_date": "2023-02-08",
+        "source_company": "CompanyA"
+      },
+      "loser_data": {
+        "id": "db7d51bc-a2a2-47ee-bdd1-2f7c6e99a155",
+        "name": "Skybridge Technologies",
+        "domain": "skybridge.net",
+        "website": "https://www.skybridge.net",
+        "billing_country": "Germany",
+        "industry": "Energy",
+        "annual_revenue": 364000000,
+        "segment": "SMB",
+        "owner_id": "33f19c4f-ee9b-43c6-910f-191413178017",
+        "created_date": "2023-02-22",
+        "source_company": "CompanyB"
+      }
+    },
+    {
+      "id": "f112b5ad-2951-4087-9e2a-5ecd4379aaa2",
+      "pair_id": "51ff0e42-534e-4fa8-90ef-f1fe58002b67_b6c833fb-69a1-4933-9a4b-76f55e21991f",
+      "accountA_id": "51ff0e42-534e-4fa8-90ef-f1fe58002b67",
+      "accountB_id": "b6c833fb-69a1-4933-9a4b-76f55e21991f",
+      "winner_id": "b6c833fb-69a1-4933-9a4b-76f55e21991f",
+      "loser_id": "51ff0e42-534e-4fa8-90ef-f1fe58002b67",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: nexusdata.com",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "a6572e30-595e-4cfc-b81a-40b4645551cf",
+          "loser_value": "b87ef935-c11f-4ec9-bae1-0cfcbe412833"
+        },
+        {
+          "field": "billing_country",
+          "winner_value": "Australia",
+          "loser_value": "Germany"
+        },
+        {
+          "field": "industry",
+          "winner_value": "Finance",
+          "loser_value": "Technology"
+        },
+        {
+          "field": "segment",
+          "winner_value": "MidMarket",
+          "loser_value": "SMB"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "b6c833fb-69a1-4933-9a4b-76f55e21991f",
+      "winner_explanation": "Higher ARR ($444,000,000 vs $105,000,000)",
+      "winner_data": {
+        "id": "b6c833fb-69a1-4933-9a4b-76f55e21991f",
+        "name": "NexusData Analytics",
+        "domain": "nexusdata.com",
+        "website": "https://www.nexusdata.com",
+        "billing_country": "Germany",
+        "industry": "Technology",
+        "annual_revenue": 444000000,
+        "segment": "SMB",
+        "owner_id": "b87ef935-c11f-4ec9-bae1-0cfcbe412833",
+        "created_date": "2023-03-06",
+        "source_company": "CompanyB"
+      },
+      "loser_data": {
+        "id": "51ff0e42-534e-4fa8-90ef-f1fe58002b67",
+        "name": "Nexus Data Inc",
+        "domain": "nexusdata.com",
+        "website": "https://www.nexusdata.com",
+        "billing_country": "Australia",
+        "industry": "Finance",
+        "annual_revenue": 105000000,
+        "segment": "MidMarket",
+        "owner_id": "a6572e30-595e-4cfc-b81a-40b4645551cf",
+        "created_date": "2023-02-15",
+        "source_company": "CompanyA"
+      }
+    },
+    {
+      "id": "b60dea82-5c1a-4ab3-8614-6119e8fa751b",
+      "pair_id": "d850deb4-5b27-4145-9311-21e143cb8442_053ef2b7-173c-476b-9965-bbac4fda3379",
+      "accountA_id": "d850deb4-5b27-4145-9311-21e143cb8442",
+      "accountB_id": "053ef2b7-173c-476b-9965-bbac4fda3379",
+      "winner_id": "d850deb4-5b27-4145-9311-21e143cb8442",
+      "loser_id": "053ef2b7-173c-476b-9965-bbac4fda3379",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: quantumleap.io",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "ff42b5fc-8378-4762-9124-9e1623b86196",
+          "loser_value": "a522b231-9830-44ae-80d5-cec40fe40b50"
+        },
+        {
+          "field": "billing_country",
+          "winner_value": "United States",
+          "loser_value": "Germany"
+        },
+        {
+          "field": "industry",
+          "winner_value": "Healthcare",
+          "loser_value": "Manufacturing"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "d850deb4-5b27-4145-9311-21e143cb8442",
+      "winner_explanation": "Higher ARR ($349,000,000 vs $226,000,000)",
+      "winner_data": {
+        "id": "d850deb4-5b27-4145-9311-21e143cb8442",
+        "name": "Quantum Leap Tech",
+        "domain": "quantumleap.io",
+        "website": "https://www.quantumleap.io",
+        "billing_country": "United States",
+        "industry": "Healthcare",
+        "annual_revenue": 349000000,
+        "segment": "Enterprise",
+        "owner_id": "ff42b5fc-8378-4762-9124-9e1623b86196",
+        "created_date": "2023-03-02",
+        "source_company": "CompanyA"
+      },
+      "loser_data": {
+        "id": "053ef2b7-173c-476b-9965-bbac4fda3379",
+        "name": "QuantumLeap Solutions",
+        "domain": "quantumleap.io",
+        "website": "https://www.quantumleap.io",
+        "billing_country": "Germany",
+        "industry": "Manufacturing",
+        "annual_revenue": 226000000,
+        "segment": "Enterprise",
+        "owner_id": "a522b231-9830-44ae-80d5-cec40fe40b50",
+        "created_date": "2023-03-20",
+        "source_company": "CompanyB"
+      }
+    },
+    {
+      "id": "bbb22f71-6acb-4138-b0aa-0dce820991bb",
+      "pair_id": "bb6eb97b-b39f-4c1b-9ec3-cb2e94af5ff9_dd131140-0d12-4098-94be-30c2688a3012",
+      "accountA_id": "bb6eb97b-b39f-4c1b-9ec3-cb2e94af5ff9",
+      "accountB_id": "dd131140-0d12-4098-94be-30c2688a3012",
+      "winner_id": "bb6eb97b-b39f-4c1b-9ec3-cb2e94af5ff9",
+      "loser_id": "dd131140-0d12-4098-94be-30c2688a3012",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: blueocean.com",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "a13f1453-7445-4d2c-942f-da450a4ea1a0",
+          "loser_value": "7779d792-5841-4b0c-a381-94746413a5e5"
+        },
+        {
+          "field": "industry",
+          "winner_value": "Retail",
+          "loser_value": "Finance"
+        },
+        {
+          "field": "segment",
+          "winner_value": "Enterprise",
+          "loser_value": "SMB"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "bb6eb97b-b39f-4c1b-9ec3-cb2e94af5ff9",
+      "winner_explanation": "Higher ARR ($258,000,000 vs $37,000,000)",
+      "winner_data": {
+        "id": "bb6eb97b-b39f-4c1b-9ec3-cb2e94af5ff9",
+        "name": "Blue Ocean Ventures",
+        "domain": "blueocean.com",
+        "website": "https://www.blueocean.com",
+        "billing_country": "United States",
+        "industry": "Retail",
+        "annual_revenue": 258000000,
+        "segment": "Enterprise",
+        "owner_id": "a13f1453-7445-4d2c-942f-da450a4ea1a0",
+        "created_date": "2023-03-12",
+        "source_company": "CompanyA"
+      },
+      "loser_data": {
+        "id": "dd131140-0d12-4098-94be-30c2688a3012",
+        "name": "BlueOcean Capital",
+        "domain": "blueocean.com",
+        "website": "https://www.blueocean.com",
+        "billing_country": "United States",
+        "industry": "Finance",
+        "annual_revenue": 37000000,
+        "segment": "SMB",
+        "owner_id": "7779d792-5841-4b0c-a381-94746413a5e5",
+        "created_date": "2023-03-27",
+        "source_company": "CompanyB"
+      }
+    },
+    {
+      "id": "8a790001-d86e-4792-87f0-45b5ea806193",
+      "pair_id": "e746a74b-f952-499d-b00a-bbb83cdbda09_c89274fb-b0a5-4b54-ab60-21519ce044c2",
+      "accountA_id": "e746a74b-f952-499d-b00a-bbb83cdbda09",
+      "accountB_id": "c89274fb-b0a5-4b54-ab60-21519ce044c2",
+      "winner_id": "e746a74b-f952-499d-b00a-bbb83cdbda09",
+      "loser_id": "c89274fb-b0a5-4b54-ab60-21519ce044c2",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: redstone.co",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "2d738198-6296-46a1-992f-be153bf30372",
+          "loser_value": "35fd2801-06a2-4871-b210-d1eaaaf85f03"
+        },
+        {
+          "field": "billing_country",
+          "winner_value": "France",
+          "loser_value": "Germany"
+        },
+        {
+          "field": "segment",
+          "winner_value": "Enterprise",
+          "loser_value": "MidMarket"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "e746a74b-f952-499d-b00a-bbb83cdbda09",
+      "winner_explanation": "Higher ARR ($363,000,000 vs $37,000,000)",
+      "winner_data": {
+        "id": "e746a74b-f952-499d-b00a-bbb83cdbda09",
+        "name": "Redstone Industries",
+        "domain": "redstone.co",
+        "website": "https://www.redstone.co",
+        "billing_country": "France",
+        "industry": "Retail",
+        "annual_revenue": 363000000,
+        "segment": "Enterprise",
+        "owner_id": "2d738198-6296-46a1-992f-be153bf30372",
+        "created_date": "2023-03-21",
+        "source_company": "CompanyA"
+      },
+      "loser_data": {
+        "id": "c89274fb-b0a5-4b54-ab60-21519ce044c2",
+        "name": "RedStone Manufacturing",
+        "domain": "redstone.co",
+        "website": "https://www.redstone.co",
+        "billing_country": "Germany",
+        "industry": "Retail",
+        "annual_revenue": 37000000,
+        "segment": "MidMarket",
+        "owner_id": "35fd2801-06a2-4871-b210-d1eaaaf85f03",
+        "created_date": "2023-04-11",
+        "source_company": "CompanyB"
+      }
+    },
+    {
+      "id": "03426dc7-3d9b-47d6-98e0-34c7547ef164",
+      "pair_id": "97ce2518-45db-4580-80ba-cfebd4357ef5_de49f82c-43f9-48f4-8546-a2f9c6ea1b97",
+      "accountA_id": "97ce2518-45db-4580-80ba-cfebd4357ef5",
+      "accountB_id": "de49f82c-43f9-48f4-8546-a2f9c6ea1b97",
+      "winner_id": "de49f82c-43f9-48f4-8546-a2f9c6ea1b97",
+      "loser_id": "97ce2518-45db-4580-80ba-cfebd4357ef5",
+      "bucket": "NEEDS_HUMAN",
+      "confidence": 0.5,
+      "reasons": [
+        "Exact domain match: cloudnine.io",
+        "Domain match with name variations"
+      ],
+      "conflicts": [
+        {
+          "field": "owner",
+          "winner_value": "08c4d139-e409-4659-9d39-335656b3808b",
+          "loser_value": "c7c7cd02-c1a3-4796-a52f-377a9be13b75"
+        },
+        {
+          "field": "billing_country",
+          "winner_value": "France",
+          "loser_value": "United States"
+        },
+        {
+          "field": "industry",
+          "winner_value": "Energy",
+          "loser_value": "Retail"
+        },
+        {
+          "field": "segment",
+          "winner_value": "SMB",
+          "loser_value": "MidMarket"
+        }
+      ],
+      "recommended_action": "needs_review",
+      "suggested_winner": "de49f82c-43f9-48f4-8546-a2f9c6ea1b97",
+      "winner_explanation": "Higher ARR ($399,000,000 vs $78,000,000)",
+      "winner_data": {
+        "id": "de49f82c-43f9-48f4-8546-a2f9c6ea1b97",
+        "name": "Cloud Nine Software",
+        "domain": "cloudnine.io",
+        "website": "https://www.cloudnine.io",
+        "billing_country": "United States",
+        "industry": "Retail",
+        "annual_revenue": 399000000,
+        "segment": "MidMarket",
+        "owner_id": "c7c7cd02-c1a3-4796-a52f-377a9be13b75",
+        "created_date": "2023-04-21",
+        "source_company": "CompanyB"
+      },
+      "loser_data": {
+        "id": "97ce2518-45db-4580-80ba-cfebd4357ef5",
+        "name": "CloudNine Systems",
+        "domain": "cloudnine.io",
+        "website": "https://www.cloudnine.io",
+        "billing_country": "France",
+        "industry": "Energy",
+        "annual_revenue": 78000000,
+        "segment": "SMB",
+        "owner_id": "08c4d139-e409-4659-9d39-335656b3808b",
+        "created_date": "2023-04-01",
+        "source_company": "CompanyA"
+      }
+    }
+  ],
+  "summary": {
+    "total_pairs": 10,
+    "auto_merge": 0,
+    "needs_human": 10,
+    "reject": 0
+  }
+}

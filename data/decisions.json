@@ -1,0 +1,52 @@
+{
+  "decisions": [
+    {
+      "pair_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d_b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "decision_type": "merge",
+      "winner_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d",
+      "loser_id": "b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "mode": "auto",
+      "timestamp": "2026-01-16T22:23:46.068Z"
+    },
+    {
+      "pair_id": "4c0887cd-16e9-43b8-8eef-8f467dd81db0_b4b23aca-76ae-46c0-af27-fdd2ed9d982a",
+      "decision_type": "merge",
+      "winner_id": "4c0887cd-16e9-43b8-8eef-8f467dd81db0",
+      "loser_id": "b4b23aca-76ae-46c0-af27-fdd2ed9d982a",
+      "mode": "reviewed",
+      "timestamp": "2026-01-16T23:37:26.605Z"
+    },
+    {
+      "pair_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d_b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "decision_type": "merge",
+      "winner_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d",
+      "loser_id": "b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "mode": "reviewed",
+      "timestamp": "2026-01-16T23:37:28.191Z"
+    },
+    {
+      "pair_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d_b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "decision_type": "merge",
+      "winner_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d",
+      "loser_id": "b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "mode": "reviewed",
+      "timestamp": "2026-01-16T23:37:28.393Z"
+    },
+    {
+      "pair_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d_b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "decision_type": "merge",
+      "winner_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d",
+      "loser_id": "b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "mode": "reviewed",
+      "timestamp": "2026-01-16T23:37:28.542Z"
+    },
+    {
+      "pair_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d_b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "decision_type": "merge",
+      "winner_id": "9f5281c0-b3cd-4947-8073-e2d9ec2a349d",
+      "loser_id": "b6037639-efb2-4d4b-9c2c-ea48d011b255",
+      "mode": "reviewed",
+      "timestamp": "2026-01-16T23:37:28.693Z"
+    }
+  ]
+}
